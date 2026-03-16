@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNLEASHED | Live Adult Community</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #050505; color: #ffffff; overflow-x: hidden; }
+        .pink-glow { text-shadow: 0 0 10px rgba(219, 39, 119, 0.8); }
+        .bg-card { background: linear-gradient(145deg, #111, #000); }
+        .animate-pulse-slow { animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+    </style>
+
+
+
+    <div id="age-gate" class="fixed inset-0 z-[100] flex items-center justify-center bg-black px-6">
+        <div class="max-w-md w-full text-center p-10 border border-zinc-800 bg-zinc-950 rounded-3xl shadow-2xl">
+            <h2 class="text-5xl font-black text-pink-600 mb-6 italic underline uppercase">18+ Only</h2>
+            <p class="text-zinc-400 mb-10 leading-relaxed text-lg">You are about to enter a private adult community. By clicking enter, you verify that you are at least 18 years of age.</p>
+            <button onclick="document.getElementById('age-gate').remove()" class="w-full py-5 bg-pink-600 hover:bg-pink-500 text-white font-black text-2xl rounded-2xl transition-all shadow-[0_0_30px_rgba(219,39,119,0.4)]">
+                ENTER ROOM
+            </button>
+            <p class="mt-6"><a href="https://google.com" class="text-zinc-600 hover:text-zinc-300 transition-colors">I am under 18 (Exit)</a></p>
+        </div>
+    </div>
+
+    <header class="relative min-h-screen flex flex-col items-center justify-center text-center px-4 py-20">
+        <div class="flex items-center space-x-2 bg-zinc-900/80 border border-green-500/40 px-5 py-2 rounded-full mb-8">
+            <span class="relative flex h-3 w-3">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+            </span>
+            <span class="text-green-400 text-xs font-black uppercase tracking-widest">Live Now: <span id="member-count">1,402</span> Members</span>
+        </div>
+
+        <h1 class="text-7xl md:text-[120px] font-black italic tracking-tighter mb-4 leading-none">
+            UNLEASHED<span class="text-pink-600 pink-glow">.</span>
+        </h1>
+        <p class="text-zinc-400 text-lg md:text-2xl max-w-2xl mx-auto mb-12 font-medium">
+            The world's most discrete, real-time adult chat. Private rooms, live sharing, and zero logs.
+        </p>
+
+        <a href="https://rumbletalk.com/client/chat.php?Rm~w7X2_" target="_blank" class="group relative inline-flex items-center justify-center px-16 py-6 font-black text-2xl bg-white text-black rounded-2xl transition-all transform hover:scale-105 hover:bg-pink-600 hover:text-white shadow-xl">
+            JOIN CHAT NOW
+            <svg class="ml-3 w-6 h-6 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </a>
+    </header>
+
+    <section class="max-w-6xl mx-auto px-6 py-24 border-t border-zinc-900">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="bg-card p-8 rounded-3xl border border-zinc-800">
+                <div class="text-4xl mb-4">🔞</div>
+                <h3 class="text-xl font-bold mb-2">Unfiltered Media</h3>
+                <p class="text-zinc-500 text-sm">Share and view live content in our media-enabled channels.</p>
+            </div>
+            <div class="bg-card p-8 rounded-3xl border border-zinc-800">
+                <div class="text-4xl mb-4">🕵️‍♂️</div>
+                <h3 class="text-xl font-bold mb-2">Ghost Privacy</h3>
+                <p class="text-zinc-500 text-sm">No accounts required. Enter a nickname and start chatting immediately.</p>
+            </div>
+            <div class="bg-card p-8 rounded-3xl border border-zinc-800">
+                <div class="text-4xl mb-4">🔥</div>
+                <h3 class="text-xl font-bold mb-2">Private DMs</h3>
+                <p class="text-zinc-500 text-sm">Take the conversation private with secure 1-on-1 messaging.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 bg-zinc-950 text-center border-t border-zinc-900">
+        <div class="mb-8 opacity-40 grayscale flex justify-center space-x-8 text-2xl">
+            <span>🔒</span><span>💬</span><span>🔞</span>
+        </div>
+        <p class="text-zinc-600 text-[10px] uppercase tracking-[0.3em] mb-4">
+            18 U.S.C. 2257 Record-Keeping Compliance • Trusted by 50k+ Members
+        </p>
+        <p class="text-zinc-800 text-[9px]">© 2026 UNLEASHED ENTERTAINMENT LTD.</p>
+    </footer>
+
+    <script>
+        // Simple script to make the member count feel "Live"
+        setInterval(() => {
+            const count = document.getElementById('member-count');
+            let current = parseInt(count.innerText.replace(',', ''));
+            let change = Math.floor(Math.random() * 5) - 2; // Rises and falls slightly
+            count.innerText = (current + change).toLocaleString();
+        }, 4000);
+    </script>
+
+
+
+<script src="./script.js"></script></body></html>
